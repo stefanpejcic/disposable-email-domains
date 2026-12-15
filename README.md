@@ -1,8 +1,8 @@
 # disposable-email-domains
 Daily-updated list of disposable email domains aggregated from multiple sources.
 
-![Domain Count](https://img.shields.io/badge/domain_count-110870-blue)
-![Last Updated](https://img.shields.io/badge/last_updated-2026--12--14-green)
+![Domain Count](https://img.shields.io/badge/domain_count-110883-blue)
+![Last Updated](https://img.shields.io/badge/last_updated-2026--12--15-green)
 
 ---
 
